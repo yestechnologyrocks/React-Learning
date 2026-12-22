@@ -50,6 +50,7 @@ console.log(manager2.getSummary()); // Employee Name: Alice Johnson and I am Man
 // Object.prototype
 
 console.log(manager instanceof null); // true
+
 // Student homework
 // Create a parent class called as Animal and a child class called Dog.
 // The Animal class should have properties like name and species, and a method called makeSound that returns a generic sound.
