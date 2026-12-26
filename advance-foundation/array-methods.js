@@ -56,3 +56,28 @@ console.log(fruits); // [ 'apple', 'banana', 'grapes', 'mango' ]
 // Student homework
 // Build a simple page of 3 tasks using slice. and then add the entry in array using splice
 // Use the sort method to sort products in array alphabetically
+
+// Array.flat() will flatten the nested array into a single array
+const nestedArray = [
+  ["Create a PR", "Review the PR", "Merge the PR"],
+  [
+    "Deploy to the dev",
+    "Deploy to SIT",
+    "Deploy to UAT",
+    "Deploy to Prod",
+    ["Test on Prod", "E2E on Prod"],
+  ],
+];
+
+console.log(nestedArray.flat());
+
+const arrayOfObjects = [
+  { name: "John", role: ["developer", "team lead"] },
+  { name: "Dev", role: ["tester"] },
+];
+// Array.flatMap() will flatten the array of objects one level
+const roles = arrayOfObjects.flatMap((employee) => employee.role);
+
+console.log(roles);
+console.log(nestedArray);
+console.log(arrayOfObjects);
