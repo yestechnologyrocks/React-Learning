@@ -31,3 +31,6 @@ for (let count2 = 1; count2 <= 5; count2++) {
     console.log(count2);
   }, 1000);
 }
+
+// Student homework
+// Create a regular object method and an arrow callback inside it.
