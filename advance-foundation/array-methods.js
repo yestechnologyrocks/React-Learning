@@ -53,6 +53,28 @@ const fruits = ["banana", "mango", "apple", "grapes"];
 fruits.sort((a, b) => a.localeCompare(b)); // Sort in alphabetical order
 console.log(fruits); // [ 'apple', 'banana', 'grapes', 'mango' ]
 
-// Student homework
+//**************** Student homework **********************
+
 // Build a simple page of 3 tasks using slice. and then add the entry in array using splice
+
+const taskList = [
+
+ "Draft project outline",
+ "Validate empty",
+ "Whitespace inputs",
+ "Review UI states and error messages",
+ "Set up repository"
+]
+
+console.log(taskList.slice(0, 1));
+console.log(taskList);
+
+taskList.splice(1, 1, "Fix bug")
+console.log(taskList);  //Output: ['Draft project outline','Fix bug','Whitespace inputs','Review UI states and error messages','Set up repository']
+
 // Use the sort method to sort products in array alphabetically
+
+const name = ["Maggi", "Pasta", "Momos", "Pizza", "Popcorn"];
+
+name.sort((a, b) => a.localeCompare(b)); // Sort in alphabetical order
+console.log(name);
