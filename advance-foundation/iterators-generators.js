@@ -11,9 +11,9 @@ function* onboardingSteps(employeeName) {
   yield `${employeeName} is starting his first task`;
 }
 
-const steps = onboardingSteps("John Doe");
+// const steps = onboardingSteps("John Doe");
 
-console.log(steps.next().value);
+// console.log(steps.next().value);
 
 // Why this is useful:
 // - The application does not need to process every step immediately.
@@ -21,5 +21,22 @@ console.log(steps.next().value);
 // - It can pause after each step.
 // - It can continue later from the next step.
 
-// Student homework
+//  *******************  Student homework  ***************************
+
 // Write a generator that yields three onboarding steps for students in school.
+
+function* onboardingSteps (students) {
+  // 1) pre-arrival setup
+  // 2) orientation and social connection
+  // 3) Early check-ins and handoffs
+
+    yield `${students} Pre-arrival setup(paperwork, tech and expectations)`;
+    yield `${students} Orientation and social connection`;
+    yield `${students} Early check-ins and handoffs`;
+}
+
+const boardingsteps = onboardingSteps("Sheha");
+
+console.log(boardingsteps.next().value);
+console.log(boardingsteps.next().value);
+console.log(boardingsteps.next().value);

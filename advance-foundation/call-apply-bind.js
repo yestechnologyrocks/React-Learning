@@ -27,3 +27,19 @@ introduceJohn("!");
 
 // Student homework
 // Write a sentence distinguishing real life example in JS where the call, apply and bind in used.
+
+const customer1 = { name: "Aarya", total: 2000};
+const customer2 = { name: "Rahul", total: 4000};
+
+function generateReceipt(discountCode, currency) {
+  console.log(`Customer: ${this.name} | Total: ${currency}${this.total} | Promo: ${discountCode}`);
+}
+
+generateReceipt.call(customer1, "SAVE10", "₹")
+
+const promodetails = ["FESTIVE20", "₹"]
+generateReceipt.apply(customer2, promodetails);
+
+const printAaryaReceipt = generateReceipt.bind(customer1, "WELCOME15", "₹");
+
+setTimeout(printAaryaReceipt, 2000);

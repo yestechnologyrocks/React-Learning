@@ -1,3 +1,5 @@
+//A set() is a list-like collection where value only occure once.
+
 const employeeSkills = new Set();
 employeeSkills.add("JavaScript");
 employeeSkills.add("React");
@@ -25,10 +27,6 @@ employees.forEach((employee) => {
 
 // console.log(uniqueSkills); // Output: Set { 'JavaScript', 'React', 'Python', 'Django', 'Spring' }
 
-// Student homework
-// Remove duplicate skill names from an array using Set.
-// Write a two- to four-sentence explanation of the concept in your own words.
-
 const A = new Set();
 A.add(1);
 A.add(2);
@@ -44,3 +42,46 @@ console.log(A.union(B)); // Output: Set { 1, 2, 3, 4, 5 }
 
 // Intersection of A and B
 console.log(A.intersection(B));
+
+
+
+// ***************** Student homework ***********************
+
+// Remove duplicate skill names from an array using Set.
+
+const students = [
+  { name: "Neha", skills: ["JavaScript", "React"] },
+  { name: "Snehal", skills: ["Python", "Node"] },
+  { name: "divya", skills: ["React", "Spring"] },
+];
+
+const uniqueSkill = new Set();
+students.forEach((students) => {
+  students.skills.forEach((skill) => uniqueSkill.add(skill));
+});
+
+console.log(uniqueSkill);
+
+// Write a two- to four-sentence explanation of the concept in your own words.
+
+// Set is a built-in collection that stores unique values of any type.
+// Automatically ignoring while preserving insertion order.
+
+// Methods and Properties
+
+// add(value): Appends new element to the Set and returns the Set object itself.
+
+// has(value): Returns a boolean(true or false) indicating whether the value exists in the Set.
+
+// delete(value): Removes the specified element and returns true if it existed.
+
+// clear(): Removes all elements from the Set.
+
+// size : A property (not a method) that returns the total count of unique items.
+
+
+// students.add('Angular');     
+// students.add('Javascript');      // Ignored, already exists
+// students.has('React');     // true
+// students.delete('Node');   // true
+// console.log(students.size);

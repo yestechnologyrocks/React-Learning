@@ -38,5 +38,16 @@ const formValues = {
 
 console.log(formValues); // { name: 'John Doe', email: 'john@gmail.com' }
 
-// Student homework
+// ****************** Student homework *******************************
+
 // Use Object.entries to render a simple settings table.
+
+const settingTable = {
+  theme: "Dark",
+  notifications: true,
+  language: "English",
+  autoSave: false
+}
+
+const settingTableEntries = Object.entries(settingTable);
+console.log(settingTableEntries);
